@@ -5,7 +5,7 @@ writestr=$2
 
 
 if [ "$#" -lt 2 ]; then
-	print "This script requriest two arguments"
+	print "This script requries two arguments"
 	exit 1
 fi
 
