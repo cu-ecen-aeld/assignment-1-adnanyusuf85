@@ -3,7 +3,6 @@
 writefile=$1
 writestr=$2
 
-
 if [ "$#" -lt 2 ]; then
 	print "This script requries two arguments"
 	exit 1
